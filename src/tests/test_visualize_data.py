@@ -43,7 +43,9 @@ class TestFashionMNISTVisualizer:
         labels_array: np.ndarray
         images_array, labels_array = training_data
         try:
-            FashionMNISTVisualizer.plot_single_image(images_array[0], labels_array[0])
+            FashionMNISTVisualizer.plot_single_image(
+                images_array[0], labels_array[0]
+            )
         except Exception as e:
             raise AssertionError(
                 f"Plotting single image raised an exception: {e}"

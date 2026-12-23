@@ -167,8 +167,12 @@ class FashionMNISTDataLoader:
     def _read_images_labels(
         self, images_filepath: str, labels_filepath: str
     ) -> FashionMNISTSplitInfo:
-        images_dict: FashionMNISTImagesInfo = self._read_images(images_filepath)
-        labels_dict: FashionMNISTLabelsInfo = self._read_labels(labels_filepath)
+        images_dict: FashionMNISTImagesInfo = self._read_images(
+            images_filepath
+        )
+        labels_dict: FashionMNISTLabelsInfo = self._read_labels(
+            labels_filepath
+        )
         if images_dict["num_images"] != labels_dict["num_labels"]:
             raise ValueError(
                 "Number of images does not match number of labels"

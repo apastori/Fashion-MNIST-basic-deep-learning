@@ -23,7 +23,9 @@ class TestFashionMNISTDataLoader:
         )
         return loader
 
-    def test_loader_initialization(self, data_loader: FashionMNISTDataLoader) -> None:
+    def test_loader_initialization(
+        self, data_loader: FashionMNISTDataLoader
+    ) -> None:
         """Test that data loader initializes without errors."""
         if data_loader is None:
             raise AssertionError("data_loader is None")
@@ -150,7 +152,9 @@ class TestFashionMNISTDataLoader:
                 f"Expected training image cols to be 28, got {cols}"
             )
 
-    def test_training_image_shape(self, data_loader: FashionMNISTDataLoader) -> None:
+    def test_training_image_shape(
+        self, data_loader: FashionMNISTDataLoader
+    ) -> None:
         """Test that each training image is 28x28."""
         training_images_dict: FashionMNISTImagesInfo
         training_images_dict, _ = data_loader.training_info
@@ -201,7 +205,9 @@ class TestFashionMNISTDataLoader:
 
     # ===== Test Data Tests =====
 
-    def test_test_data_structure(self, data_loader: FashionMNISTDataLoader) -> None:
+    def test_test_data_structure(
+        self, data_loader: FashionMNISTDataLoader
+    ) -> None:
         """Test that test data has correct structure (images_dict, labels_dict)."""
         test_images_dict: FashionMNISTImagesInfo
         test_labels_dict: FashionMNISTLabelsInfo
@@ -296,7 +302,9 @@ class TestFashionMNISTDataLoader:
                 f"but got {num_labels} labels"
             )
 
-    def test_test_image_dimensions(self, data_loader: FashionMNISTDataLoader) -> None:
+    def test_test_image_dimensions(
+        self, data_loader: FashionMNISTDataLoader
+    ) -> None:
         """Test that test images have correct dimensions (28x28)."""
         test_images_dict: FashionMNISTImagesInfo
         test_images_dict, _ = data_loader.test_info
@@ -311,7 +319,9 @@ class TestFashionMNISTDataLoader:
                 f"Expected test image cols to be 28, got {cols}"
             )
 
-    def test_test_image_shape(self, data_loader: FashionMNISTDataLoader) -> None:
+    def test_test_image_shape(
+        self, data_loader: FashionMNISTDataLoader
+    ) -> None:
         """Test that each test image is 28x28."""
         test_images_dict: FashionMNISTImagesInfo
         test_images_dict, _ = data_loader.test_info
